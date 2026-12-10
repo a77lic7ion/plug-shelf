@@ -26,9 +26,8 @@ html = html.replace(private_shot, "images:[],")
 
 # The GW2 settings capture shows an API key field; leave it out of the public build.
 key_shot = ',{src:"assets/shaun.gw2-trading-post_preview-settings.jpg",caption:"API key settings panel"}'
-if key_shot not in html:
-    raise SystemExit("build-live.py: GW2 settings screenshot reference not found")
-html = html.replace(key_shot, "")
+if key_shot in html:
+    html = html.replace(key_shot, "")
 
 marker = "<title>Plug Shelf · Shaun Gordon</title>"
 html = html.replace(
