@@ -294,14 +294,14 @@ const REPOS = [
   images:[],
   install:"cp -r shaun.window-switcher ~/.config/omarchy/plugins/",
   notes:["Local plugin: no public repository yet.","Default bar section is center (fixed 10 Dec 2026).","Uses the Hyprland hl.dsp.focus dispatcher, not legacy dispatch syntax."]},
- {slug:"shaun.gw2-wallpaper",name:"GW2 Live Wallpaper",id:"shaun.gw2-wallpaper",version:"0.1.0",visibility:"Local",state:"Local",stars:0,forks:0,lang:"QML",color:"#41b883",updated:"10 Dec 2026",
-  desc:"A full-screen Divinity's Reach wallpaper that follows Johannesburg time and weather.",
+ {slug:"shaun.gw2-wallpaper",name:"GW2 Live Wallpaper",id:"shaun.gw2-wallpaper",version:"0.2.0",visibility:"Local",state:"Local",stars:0,forks:0,lang:"QML",color:"#41b883",updated:"10 Dec 2026",
+  desc:"A full-screen GW2 wallpaper with two cities: Divinity's Reach (five scenes) and Rata Sum (hourly frames with baked rain). Follows Johannesburg time and weather.",
   topics:["guild-wars-2","wallpaper","weather","wayland","local"],
-  files:["Service.qml","WallpaperSurface.qml","Weather.qml","SceneModel.js","Panel.qml","config.toml","README.md","assets/"],
-  features:["Bottom-layer, click-through Wayland surface covering every monitor","Five generated scenes: Dawn, Midday, Golden dusk, Night and Overcast, cross-fading in 900 ms","Time from Open-Meteo sunrise and sunset for Johannesburg (SAST, UTC+2)","Weather from Open-Meteo; WMO rain codes turn on a 90-streak vector rain overlay","Settings panel from the weather glyph: Active toggle, scene buttons, rain controls and refresh presets"],
+  files:["Service.qml","WallpaperSurface.qml","Weather.qml","SceneModel.js","Settings.qml","Panel.qml","config.toml","README.md","assets/"],
+  features:["Bottom-layer, click-through Wayland surface covering every monitor","Two cities: Divinity's Reach (Dawn/Midday/Golden dusk/Night/Overcast) and Rata Sum (16 hourly frames, 04:00-19:00, plus baked rain frames)","City selector in the panel or config; Divinity's Reach keeps vector rain, Rata Sum uses baked rain","Time from Open-Meteo sunrise/sunset for Johannesburg (SAST, UTC+2)","Weather from Open-Meteo; 90-streak vector rain overlay for Divinity's Reach","Settings panel from the weather glyph: Active toggle, CITY buttons, scene buttons (Divinity's Reach only), rain controls and refresh presets"],
   images:[],
   install:"cp -r shaun.gw2-wallpaper ~/.config/omarchy/plugins/",
-  notes:["Local plugin built 26 Nov 2026; scene art refreshed 10 Dec 2026. No marketplace submission yet.","Add the id to plugins[] and a bar.layout section in ~/.config/omarchy/shell.json, then restart the shell. No API key needed."]},
+  notes:["Local plugin built 26 Nov 2026; Rata Sum city and hourly frames added 10 Dec 2026 (v0.2.0). No marketplace submission yet.","Add the id to plugins[] and a bar.layout section in ~/.config/omarchy/shell.json, then restart the shell. No API key needed."]},
  {slug:"shaun.quick-commands",name:"Quick Commands",id:"shaun.quick-commands",version:"1.0.0",visibility:"Local",state:"Pending",stars:0,forks:0,lang:"QML",color:"#41b883",updated:"27 Nov 2026",
   desc:"A bar button opening a searchable panel of terminal commands, with sudo, custom commands and collapsible categories.",
   topics:["omarchy","bar","terminal","commands","local"],
@@ -312,6 +312,7 @@ const REPOS = [
   notes:["Built 27 Nov 2026; manifest validates and the plugin is enabled in shell.json.","Shell restart was blocked by a locked session, so activation and testing are still pending."]}
 ];
 const UPDATES=[
+ {date:"10 Dec 2026",title:"GW2 Live Wallpaper gains Rata Sum",text:"Second city with 16 hourly frames and baked rain variants; a CITY selector in the panel; manifest bumped to 0.2.0. Shell restart still pending because the session was locked."},
  {date:"10 Dec 2026",title:"Local plugin updates and AI Paperclip",text:"AI Desktop Agent gains the AI Paperclip pet and per-pet sound overrides; Overflow and Wallpaper Rotation get search/grid/grouping and pause/settings fixes; GW2 Live Wallpaper scene art and Free Games panel refresh."},
  {date:"9 Dec 2026",title:"AI Desktop Agent sound library and error handling",text:"New start, wait, failure and completion cues, a local sound picker with previews, an error state, and a taller panel with Save Config."},
  {date:"27 Nov 2026",title:"Quick Commands built",text:"Searchable terminal-command panel with per-command sudo and collapsible categories; enabled locally, activation pending shell restart."},
