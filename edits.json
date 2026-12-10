@@ -44,7 +44,7 @@
     ]
   },
   "omarchy-overflow": {
-    "desc": "File plugin bar icons taking up space into a drop-down panel that never collides with the app shortcuts.",
+    "desc": "File bar icons into a drop-down panel that never collides with the app shortcuts, with search, grid/list views and grouped sections.",
     "install": "omarchy plugin add https://github.com/a77lic7ion/omarchy-overflow.git --enable",
     "images": [
       {
@@ -58,7 +58,7 @@
     ]
   },
   "omarchy-wallpaper-rotator": {
-    "desc": "Control Omarchy's wallpaper rotation timer from a bar widget and drop-down panel.",
+    "desc": "Control Omarchy's wallpaper rotation timer from a bar widget and drop-down panel, with pause/resume from the status pill and subfolders included.",
     "install": "omarchy plugin add https://github.com/a77lic7ion/omarchy-wallpaper-rotator.git --enable",
     "images": [
       {
@@ -116,7 +116,7 @@
     ]
   },
   "omarchy-ai-desktop-agent": {
-    "desc": "A small desk robot / Orc that types, waits and rings as Hermes and OpenCode sessions change state, with separate cues for starting work, waiting, failure and completion.",
+    "desc": "A small desk robot that types, waits and rings as Hermes and OpenCode sessions change state, with separate cues for starting work, waiting, failure and completion.",
     "install": "omarchy plugin add https://github.com/a77lic7ion/omarchy-ai-desktop-agent.git --enable",
     "images": [
       {
